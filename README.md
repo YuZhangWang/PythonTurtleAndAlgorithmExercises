@@ -30,7 +30,7 @@
 | 原始目录 | `Python/16TurtleAndAlgorithmExercises` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonTurtleAndAlgorithmExercises`](https://github.com/YuZhangWang/PythonTurtleAndAlgorithmExercises) |
-| 配套博客 | [Turtle And Algorithm Exercises](https://yuzhang.wang/project-python-turtle-and-algorithm-exercises/) |
+| 配套博客 | [Turtle And Algorithm Exercises](https://yuzhang.wang/313-python-turtle-and-algorithm-exercises/) |
 
 ## 目录结构
 
@@ -127,7 +127,7 @@ DayUp(Dayfactor)
 
 ## 相关文章
 
-- 博客文章：[Turtle And Algorithm Exercises](https://yuzhang.wang/project-python-turtle-and-algorithm-exercises/)
+- 博客文章：[Turtle And Algorithm Exercises](https://yuzhang.wang/313-python-turtle-and-algorithm-exercises/)
 - GitHub 仓库：[PythonTurtleAndAlgorithmExercises](https://github.com/YuZhangWang/PythonTurtleAndAlgorithmExercises)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
